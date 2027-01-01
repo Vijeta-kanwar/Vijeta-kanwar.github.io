@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="Vijeta Kanwar — Software Engineering, Backend Systems and AI.">
+
+    <title>Vijeta Kanwar — Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&family=Ballet&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- JavaScript -->
+    <script src="./script.js" defer></script>
+</head>
+<div class="pen-cursor">
+    <span>✒</span>
+</div>
+<canvas id="ink-trail"></canvas>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">Vijeta<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#work">Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="mailto:vijetakanwar1010@gmail.com"
+           class="nav-contact">
+            Let's talk ↗
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">
+            ☰
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-meta">
+                <span class="handwritten">hi, I'm Vijeta ✍</span>
+                <span class="meta-right">PORTFOLIO · 2027</span>
+            </div>
+
+            <div class="hero-center">
+
+                <p class="eyebrow">
+                    <span class="green-dot"></span>
+                    ENGINEERING · SYSTEMS · AI
+                </p>
+
+                <h1 class="hero-name">
+                    Vijeta<br>
+                    <span>Kanwar.</span>
+                </h1>
+
+                <div class="calligraphy-wrap">
+
+                    <p class="tiny-note">a little space on the internet</p>
+
+                    <svg class="calligraphy"
+                         id="calligraphy"
+                         viewBox="0 0 1100 340"
+                         role="img"
+                         aria-label="Portfolio written in blue ink">
+
+                        <defs>
+                            <clipPath id="writingClip">
+                                <rect id="revealRect"
+                                      x="0" y="0"
+                                      width="0" height="340"/>
+                            </clipPath>
+                        </defs>
+
+                        <text class="portfolio-text"
+                              x="35" y="245">
+                            portfolio
+                        </text>
+
+                        <text class="portfolio-text portfolio-reveal"
+                              x="35" y="245"
+                              clip-path="url(#writingClip)">
+                            portfolio
+                        </text>
+
+                        <!-- Path for the moving pen -->
+                        <path id="penPath"
+                              d="M 55 265
+                                 C 170 180, 240 290, 340 235
+                                 S 490 175, 560 230
+                                 S 750 280, 850 210
+                                 S 980 170, 1050 210"
+                              fill="none"
+                              stroke="none"/>
+
+                        <!-- Fountain pen -->
+                        <g id="fountainPen">
+
+                            <g transform="rotate(-42)">
+
+                                <rect x="-9" y="-78"
+                                      width="18" height="100"
+                                      rx="8"
+                                      fill="#182e4b"/>
+
+                                <rect x="-9" y="-78"
+                                      width="18" height="20"
+                                      rx="5"
+                                      fill="#c49a59"/>
+
+                                <path d="M-9 22 L0 48 L9 22 Z"
+                                      fill="#c49a59"/>
+
+                                <path d="M0 28 L0 44"
+                                      stroke="#fff1ce"
+                                      stroke-width="1.5"/>
+
+                                <circle cx="0" cy="-30"
+                                        r="3" fill="#c49a59"/>
+
+                            </g>
+
+                        </g>
+
+                    </svg>
+
+                </div>
+
+                <p class="hero-description">
+                    I build things, solve problems and explore
+                    what happens when technology meets curiosity.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#work" class="primary-button">
+                        Explore my work ↗
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Get to know me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-footer">
+                <span>SCROLL TO EXPLORE ↓</span>
+                <span>BASED IN INDIA · OPEN TO OPPORTUNITIES</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-label">
+                <span>01 / THE PERSON</span>
+                <span class="handwritten">beyond the code</span>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-heading">
+                    <p class="eyebrow">A LITTLE INTRODUCTION</p>
+
+                    <h2>
+                        Hello,<br>
+                        world<span>.</span>
+                    </h2>
+
+                    <p class="handwritten about-hand">
+                        and a little about me...
+                    </p>
+                </div>
+
+                <div class="about-copy">
+
+                    <p class="about-lead">
+                        I'm Vijeta, an undergraduate student
+                        at <strong>IGDTUW</strong>, interested in
+                        building software that works beyond
+                        just the happy path.
+                    </p>
+
+                    <p>
+                        I enjoy backend engineering, understanding
+                        how systems behave under pressure and
+                        exploring the possibilities of AI and
+                        intelligent applications.
+                    </p>
+
+                    <p>
+                        From working with databases and APIs to
+                        experimenting with machine learning,
+                        I like learning by building, breaking
+                        things and figuring out why they broke.
+                    </p>
+
+                    <p class="handwritten about-signature">
+                        Always curious. Always building.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+<section class="section journey-section" id="journey">
+
+    <div class="section-label">
+        <span>01 — THE JOURNEY</span>
+        <span class="handwritten">one step at a time ✍</span>
+    </div>
+
+    <h2 class="section-heading">
+        Chapters of my journey<span>.</span>
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-date">PRESENT</div>
+
+            <div class="timeline-content">
+                <h3>Undergraduate Student</h3>
+                <p class="timeline-place">
+                    Indira Gandhi Delhi Technical University for Women (IGDTUW)
+                </p>
+                
+                <p class="degree-info">
+                    B.Tech · Information Technology · Batch of 2028
+                </p>
+                <p>
+                    Exploring software engineering, computer science
+                    fundamentals, backend development and artificial intelligence.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2026</div>
+
+            <div class="timeline-content">
+                <h3>Building & Experimenting</h3>
+                <p class="timeline-place">
+                    Independent Engineering Projects
+                </p>
+                <p>
+                    Building backend systems, exploring concurrency,
+                    experimenting with AI-powered developer tools and
+                    learning through hands-on engineering.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">ONGOING</div>
+
+            <div class="timeline-content">
+                <h3>Learning by Building</h3>
+                <p class="timeline-place">
+                    Code, Curiosity & Continuous Growth
+                </p>
+                <p>
+                    Strengthening problem-solving skills, exploring
+                    system design and turning ideas into working software.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        
+<section class="section" id="work">
+
+    <div class="section-label">
+        <span>02 — SELECTED WORK</span>
+        <span class="handwritten">things I've built ♡</span>
+    </div>
+
+    <h2 class="section-heading">
+        A few things I've <span>made.</span>
+    </h2>
+
+    <p class="section-intro">
+        I like building things that solve actual engineering problems.
+        Here's a glimpse into what I've been working on.
+    </p>
+
+
+    <!-- PROJECT 01 : CODE COMPASS -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+            <span class="project-index">01 /</span>
+            <span class="project-type">AI · DEVELOPER TOOLS</span>
+        </div>
+
+        <h3>Code Compass</h3>
+
+        <p class="project-tagline">
+            Finding your way through code, without getting lost.
+        </p>
+
+        <p class="project-description">
+            An AI-powered semantic code search system that helps
+            developers understand and navigate large Git repositories
+            using natural language.
+
+            Built an indexing pipeline using AST-based code chunking,
+            incremental re-indexing with content hashes, and a
+            retrieval-augmented generation (RAG) workflow.
+
+            Implemented vector search using pgvector and Gemini
+            embeddings, with file and line-level references for
+            retrieved code.
+        </p>
+
+        <div class="tech-tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+            <span>pgvector</span>
+            <span>Gemini API</span>
+            <span>RAG</span>
+            <span>Docker</span>
+        </div>
+
+        <p class="project-description" style="margin-top:20px;">
+            Built a 20-question evaluation harness achieving
+            95% Recall@5 on the curated evaluation set.
+        </p>
+
+        <a
+            href="https://github.com/Vijeta-kanwar/code-compass"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+        >
+            Explore repository ↗
+        </a>
+
+    </article>
+
+
+    <!-- PROJECT 02 : AEROCORE -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+            <span class="project-index">02 /</span>
+            <span class="project-type">BACKEND · SYSTEM DESIGN</span>
+        </div>
+
+        <h3>AeroCore</h3>
+
+        <p class="project-tagline">
+            Making concurrent bookings reliable.
+        </p>
+
+        <p class="project-description">
+            A concurrency-safe flight booking backend built to
+            handle simultaneous reservation requests without
+            overselling seats.
+
+            Implemented atomic seat updates, reservation state
+            transitions, idempotency keys, JWT-based ownership
+            checks and an automated hold-expiry mechanism.
+
+            Tested concurrent booking behaviour using 20 threads
+            against a real PostgreSQL database with Testcontainers,
+            ensuring exactly one successful booking for the contested seat.
+        </p>
+
+        <div class="tech-tags">
+            <span>Java 17</span>
+            <span>Spring Boot</span>
+            <span>PostgreSQL</span>
+            <span>JPA</span>
+            <span>Flyway</span>
+            <span>Testcontainers</span>
+            <span>JWT</span>
+        </div>
+
+        <a
+            href="https://github.com/Vijeta-kanwar/aerocore"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+        >
+            Explore repository ↗
+        </a>
+
+    </article>
+
+</section>
+
+
+       
+<section class="section skills-section" id="skills">
+
+    <div class="section-label">
+        <span>03 — MY TOOLKIT</span>
+        <span class="handwritten">always learning ♡</span>
+    </div>
+
+    <h2 class="section-heading">
+        Things I work <span>with.</span>
+    </h2>
+
+    <p class="section-intro">
+        A growing collection of languages, tools and concepts
+        that help me turn ideas into working software.
+    </p>
+
+    <div class="skills-grid">
+
+        <!-- 01 -->
+
+        <div class="skill-group">
+            <span class="skill-number">01 / LANGUAGES</span>
+
+            <h3>Languages</h3>
+
+            <p>
+                Java<br>
+                Python<br>
+                JavaScript<br>
+                SQL
+            </p>
+        </div>
+
+
+        <!-- 02 -->
+
+        <div class="skill-group">
+            <span class="skill-number">02 / BACKEND</span>
+
+            <h3>Backend Engineering</h3>
+
+            <p>
+                Spring Boot<br>
+                FastAPI<br>
+                REST APIs<br>
+                JPA / Hibernate<br>
+                JWT Authentication
+            </p>
+        </div>
+
+
+        <!-- 03 -->
+
+        <div class="skill-group">
+            <span class="skill-number">03 / DATABASES</span>
+
+            <h3>Data & Storage</h3>
+
+            <p>
+                PostgreSQL<br>
+                MySQL<br>
+                pgvector<br>
+                Database Design<br>
+                SQL Querying
+            </p>
+        </div>
+
+
+        <!-- 04 -->
+
+        <div class="skill-group">
+            <span class="skill-number">04 / AI & ML</span>
+
+            <h3>Artificial Intelligence</h3>
+
+            <p>
+                PyTorch<br>
+                Large Language Models<br>
+                RAG Pipelines<br>
+                Embeddings<br>
+                CNN / Deep Learning
+            </p>
+        </div>
+
+
+        <!-- 05 -->
+
+        <div class="skill-group">
+            <span class="skill-number">05 / ENGINEERING</span>
+
+            <h3>Core Concepts</h3>
+
+            <p>
+                Data Structures & Algorithms<br>
+                Object-Oriented Programming<br>
+                Operating Systems<br>
+                Computer Networks<br>
+                Concurrency
+            </p>
+        </div>
+
+
+        <!-- 06 -->
+
+        <div class="skill-group">
+            <span class="skill-number">06 / TOOLS</span>
+
+            <h3>Developer Tools</h3>
+
+            <p>
+                Git & GitHub<br>
+                Docker<br>
+                Testcontainers<br>
+                VS Code<br>
+                Linux
+            </p>
+        </div>
+
+    </div>
+
+    <div class="skills-note">
+        <p class="handwritten">
+            Still curious. Still experimenting. Still building.
+        </p>
+    </div>
+
+</section>
+
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-top">
+        <span>04 — THE NEXT CHAPTER</span>
+        <span>OPEN TO OPPORTUNITIES ✳</span>
+    </div>
+
+    <div class="contact-content">
+
+        <p class="contact-handwritten">
+            Well, that's a little about me...
+        </p>
+
+        <h2>
+            Let's make<br>
+            something <span>meaningful.</span>
+        </h2>
+
+        <p class="contact-description">
+            Interested in working together, discussing engineering,
+            exploring ideas or just having a good conversation?
+            My inbox is always open.
+        </p>
+
+        <a href="mailto:vijetakanwar1010@gmail.com"
+           class="contact-button">
+            Say hello <span>↗</span>
+        </a>
+
+        <p class="contact-email">
+            vijetakanwar1010@gmail.com
+        </p>
+
+    </div>
+
+    <div class="contact-socials">
+
+        <a href="https://github.com/Vijeta-kanwar"
+           target="_blank">GitHub ↗</a>
+
+        <a href="https://linkedin.com/in/vijeta-kanwar-a7366a31b"
+           target="_blank">LinkedIn ↗</a>
+
+        <a href="mailto:vijetakanwar1010@gmail.com">
+           Email ↗
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="site-footer">
+    <span>© 2027 · Vijeta Kanwar</span>
+    <span>Made with curiosity & a little caffeine.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+
+       
+
+
+</body>
+</html>
